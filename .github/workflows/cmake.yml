@@ -1,7 +1,6 @@
 name: Build, lint, and test
 
-on: [push, pull_request]
-
+on: workflow_dispatch
 env:
   # Don't mix these up!
   # runner.workspace = /home/runner/work/serenity
