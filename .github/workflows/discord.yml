@@ -1,7 +1,6 @@
 name: Discord notifications
 
-on: [push, pull_request_target]
-
+on: workflow_dispatch
 jobs:
   notify_discord:
     runs-on: ubuntu-20.04
